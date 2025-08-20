@@ -1,0 +1,12 @@
+{
+  "part_type": "flange",
+  "units": "mm",
+  "params": {
+    "outer_diameter": 85,
+    "bore_diameter": 55,
+    "thickness": 7,
+    "bolt_circle_diameter": 65,
+    "bolt_count": 8,
+    "bolt_diameter": 12
+  }
+}
